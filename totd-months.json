@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-27T21:31:09.798Z",
+  "fetchedAt": "2026-11-28T21:31:08.882Z",
   "maps": [
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",
@@ -243,6 +243,15 @@
       "day": 27,
       "monthYear": "2026-11",
       "leaderboardUid": "8817caae-3a4a-47f7-92cd-ee41bc132674"
+    },
+    {
+      "mapUid": "1PSO9lSeM2j4OGzuDaPwUWJbbPg",
+      "mapId": "25cdf265-9749-49a2-905d-9a22e215163a",
+      "name": "Navy Reverie",
+      "authorTimeMs": 48318,
+      "day": 28,
+      "monthYear": "2026-11",
+      "leaderboardUid": "cb09841f-9328-4953-abb6-0a73572ca9c2"
     },
     {
       "mapUid": "I1gkMBKI0Y5BMSFstmzsIqbUlB",

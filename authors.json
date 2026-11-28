@@ -40257,10 +40257,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "1PSO9lSeM2j4OGzuDaPwUWJbbPg",
+      "mapId": "25cdf265-9749-49a2-905d-9a22e215163a",
+      "name": "Navy Reverie",
+      "authorTimeMs": 48318,
+      "day": 28,
+      "monthYear": "2026-11",
+      "leaderboardUid": "cb09841f-9328-4953-abb6-0a73572ca9c2",
+      "authorCount": 50,
+      "totalFinishers": 2706,
+      "pct": 1.8,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-11-27T21:31:29.713Z",
-  "medalsRefreshedAt": "2026-11-27T22:04:41.131Z",
+  "generatedAt": "2026-11-28T21:31:17.557Z",
+  "medalsRefreshedAt": "2026-11-28T22:02:39.210Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
