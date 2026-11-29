@@ -23532,6 +23532,18 @@
       ],
       "env": "GreenCoast",
       "mxid": 373641
+    },
+    "CnB9FOkhisdB6wdVvDpFHceV4Xj": {
+      "found": true,
+      "name": "Slippery When Wood",
+      "tags": [
+        "Wood",
+        "Water",
+        "Ice",
+        "Reactor"
+      ],
+      "env": "BlueBay",
+      "mxid": 357103
     }
   }
 }

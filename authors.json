@@ -40276,10 +40276,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "CnB9FOkhisdB6wdVvDpFHceV4Xj",
+      "mapId": "601f4e43-2a9b-47dd-97f4-abdd57537fdc",
+      "name": "$s$i$0FFSlippery $FFFWhen $960Wood",
+      "authorTimeMs": 50613,
+      "day": 29,
+      "monthYear": "2026-11",
+      "leaderboardUid": "9d69818e-5bab-4154-9991-8f25043795bb",
+      "authorCount": 441,
+      "totalFinishers": 2834,
+      "pct": 15.6,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-11-28T21:31:17.557Z",
-  "medalsRefreshedAt": "2026-11-28T22:02:39.210Z",
+  "generatedAt": "2026-11-29T21:31:27.182Z",
+  "medalsRefreshedAt": "2026-11-29T22:02:12.894Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T21:31:08.882Z",
+  "fetchedAt": "2026-11-29T21:31:08.833Z",
   "maps": [
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",
@@ -252,6 +252,15 @@
       "day": 28,
       "monthYear": "2026-11",
       "leaderboardUid": "cb09841f-9328-4953-abb6-0a73572ca9c2"
+    },
+    {
+      "mapUid": "CnB9FOkhisdB6wdVvDpFHceV4Xj",
+      "mapId": "601f4e43-2a9b-47dd-97f4-abdd57537fdc",
+      "name": "$s$i$0FFSlippery $FFFWhen $960Wood",
+      "authorTimeMs": 50613,
+      "day": 29,
+      "monthYear": "2026-11",
+      "leaderboardUid": "9d69818e-5bab-4154-9991-8f25043795bb"
     },
     {
       "mapUid": "I1gkMBKI0Y5BMSFstmzsIqbUlB",
