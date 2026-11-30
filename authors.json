@@ -40295,10 +40295,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "71IJWqGUE350fA2sjuj06V4RWy",
+      "mapId": "4c09bf71-6861-4a24-9ce1-342e648263bb",
+      "name": "Bobcorn",
+      "authorTimeMs": 41817,
+      "day": 30,
+      "monthYear": "2026-11",
+      "leaderboardUid": "63287cfa-569f-40c4-a103-cc5d1b6d5e65",
+      "authorCount": 292,
+      "totalFinishers": 2961,
+      "pct": 9.9,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-11-30T00:07:17.268Z",
-  "medalsRefreshedAt": "2026-11-29T22:02:12.894Z",
+  "generatedAt": "2026-11-30T21:31:31.411Z",
+  "medalsRefreshedAt": "2026-11-30T22:04:15.401Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
