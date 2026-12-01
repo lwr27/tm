@@ -40314,10 +40314,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
+      "mapId": "fa5b84f9-4443-4b77-8cd4-e93a1d113829",
+      "name": "$7FD$s$iRally Lagoon",
+      "authorTimeMs": 40268,
+      "day": 1,
+      "monthYear": "2026-12",
+      "leaderboardUid": "87792fb7-f6b7-41ba-8324-c4098217de88",
+      "authorCount": 50,
+      "totalFinishers": 2740,
+      "pct": 1.8,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-11-30T21:31:31.411Z",
-  "medalsRefreshedAt": "2026-11-30T22:04:15.401Z",
+  "generatedAt": "2026-12-01T21:31:20.243Z",
+  "medalsRefreshedAt": "2026-12-01T22:03:26.978Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",

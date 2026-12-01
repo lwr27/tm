@@ -23554,6 +23554,17 @@
       ],
       "env": "Stadium",
       "mxid": 367756
+    },
+    "G80CAn38RlPmi6fVgdzlsV_pQ69": {
+      "found": true,
+      "name": "Rally Lagoon",
+      "tags": [
+        "RallyCar",
+        "Reactor",
+        "Mixed"
+      ],
+      "env": "Stadium",
+      "mxid": 373953
     }
   }
 }
