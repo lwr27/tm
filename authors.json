@@ -40333,10 +40333,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "mkbOnKw5WK4ik7oP41gxmpV6J7m",
+      "mapId": "b9fbdf54-cfd5-4fba-921a-e508e31b1f0a",
+      "name": "$BCD$s$iLost in the Echo $gft' votisx",
+      "authorTimeMs": 47928,
+      "day": 2,
+      "monthYear": "2026-12",
+      "leaderboardUid": "6156a2a0-1a16-4ce4-b00a-80905f88f163",
+      "authorCount": 251,
+      "totalFinishers": 2950,
+      "pct": 8.5,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-01T21:31:20.243Z",
-  "medalsRefreshedAt": "2026-12-01T22:03:26.978Z",
+  "generatedAt": "2026-12-02T21:31:28.618Z",
+  "medalsRefreshedAt": "2026-12-02T22:05:02.652Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
