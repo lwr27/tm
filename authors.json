@@ -40352,10 +40352,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "ys9j90gLDiNTTFACqqE5_0NdUoj",
+      "mapId": "bb7cf7eb-25cf-4b62-a1d9-d0b31d8adc05",
+      "name": "TACHELES ft' huebsch_af",
+      "authorTimeMs": 50974,
+      "day": 3,
+      "monthYear": "2026-12",
+      "leaderboardUid": "f2508ffc-7c3c-4056-ab53-e42aba9bd170",
+      "authorCount": 108,
+      "totalFinishers": 2796,
+      "pct": 3.9,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-02T21:31:28.618Z",
-  "medalsRefreshedAt": "2026-12-02T22:05:02.652Z",
+  "generatedAt": "2026-12-03T21:31:30.001Z",
+  "medalsRefreshedAt": "2026-12-03T22:04:09.299Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",

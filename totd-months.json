@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T21:31:14.217Z",
+  "fetchedAt": "2026-12-03T21:31:18.552Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -18,6 +18,15 @@
       "day": 2,
       "monthYear": "2026-12",
       "leaderboardUid": "6156a2a0-1a16-4ce4-b00a-80905f88f163"
+    },
+    {
+      "mapUid": "ys9j90gLDiNTTFACqqE5_0NdUoj",
+      "mapId": "bb7cf7eb-25cf-4b62-a1d9-d0b31d8adc05",
+      "name": "TACHELES ft' huebsch_af",
+      "authorTimeMs": 50974,
+      "day": 3,
+      "monthYear": "2026-12",
+      "leaderboardUid": "f2508ffc-7c3c-4056-ab53-e42aba9bd170"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",
