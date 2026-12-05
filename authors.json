@@ -40390,10 +40390,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "yNOqsFyWomWku3toDsx0Z73Irb8",
+      "mapId": "193f4e78-b054-4734-b473-83c3c8e77941",
+      "name": "Vespertine ft' votisx",
+      "authorTimeMs": 44705,
+      "day": 5,
+      "monthYear": "2026-12",
+      "leaderboardUid": "aa35a54a-5e2d-4396-95f0-4ee1cf6d5455",
+      "authorCount": 104,
+      "totalFinishers": 2644,
+      "pct": 3.9,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-04T21:31:19.145Z",
-  "medalsRefreshedAt": "2026-12-04T22:03:33.210Z",
+  "generatedAt": "2026-12-05T21:31:16.019Z",
+  "medalsRefreshedAt": "2026-12-05T22:02:15.093Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
