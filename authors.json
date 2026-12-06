@@ -40409,10 +40409,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "pJ4uxJIU2bTObSFoiqrXHazIth3",
+      "mapId": "f402f620-d02c-40c4-8dcc-990f1a592691",
+      "name": "Scrooge’s Ghosts",
+      "authorTimeMs": 38628,
+      "day": 6,
+      "monthYear": "2026-12",
+      "leaderboardUid": "06fce578-30ff-4dee-8487-70a014f4ad4c",
+      "authorCount": 974,
+      "totalFinishers": 2957,
+      "pct": 32.9,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-05T21:31:16.019Z",
-  "medalsRefreshedAt": "2026-12-05T22:02:15.093Z",
+  "generatedAt": "2026-12-06T21:31:37.819Z",
+  "medalsRefreshedAt": "2026-12-06T22:04:35.733Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",

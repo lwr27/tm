@@ -23599,6 +23599,16 @@
       ],
       "env": "Stadium",
       "mxid": 371900
+    },
+    "pJ4uxJIU2bTObSFoiqrXHazIth3": {
+      "found": true,
+      "name": "Scrooge’s Ghosts",
+      "tags": [
+        "Scenery",
+        "Mixed"
+      ],
+      "env": "Stadium",
+      "mxid": 370320
     }
   }
 }

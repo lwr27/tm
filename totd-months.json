@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T21:31:05.139Z",
+  "fetchedAt": "2026-12-06T21:31:07.626Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -45,6 +45,15 @@
       "day": 5,
       "monthYear": "2026-12",
       "leaderboardUid": "aa35a54a-5e2d-4396-95f0-4ee1cf6d5455"
+    },
+    {
+      "mapUid": "pJ4uxJIU2bTObSFoiqrXHazIth3",
+      "mapId": "f402f620-d02c-40c4-8dcc-990f1a592691",
+      "name": "Scrooge’s Ghosts",
+      "authorTimeMs": 38628,
+      "day": 6,
+      "monthYear": "2026-12",
+      "leaderboardUid": "06fce578-30ff-4dee-8487-70a014f4ad4c"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",
