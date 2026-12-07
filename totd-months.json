@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T21:31:07.626Z",
+  "fetchedAt": "2026-12-07T21:31:15.731Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -54,6 +54,15 @@
       "day": 6,
       "monthYear": "2026-12",
       "leaderboardUid": "06fce578-30ff-4dee-8487-70a014f4ad4c"
+    },
+    {
+      "mapUid": "yGezftFTFEx46_vMNgYueItfbSb",
+      "mapId": "de8ba92f-034a-4395-9ba7-9a2f365855e0",
+      "name": "$6fe$iPolar $fffIsle $6feft' $fffPrizzly",
+      "authorTimeMs": 42500,
+      "day": 7,
+      "monthYear": "2026-12",
+      "leaderboardUid": "beeee8ec-4427-49cc-9a46-4e348acc8241"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",
