@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T21:31:15.731Z",
+  "fetchedAt": "2026-12-08T21:31:11.314Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -63,6 +63,15 @@
       "day": 7,
       "monthYear": "2026-12",
       "leaderboardUid": "beeee8ec-4427-49cc-9a46-4e348acc8241"
+    },
+    {
+      "mapUid": "BT0TpXvMCfqcnsr7C0aJ2q5hEWg",
+      "mapId": "b971ee29-9cc8-47a0-9c9a-1d1d7890b75d",
+      "name": "$o$i$AF0 Rebellio",
+      "authorTimeMs": 47285,
+      "day": 8,
+      "monthYear": "2026-12",
+      "leaderboardUid": "c25304ba-f7f8-4760-ae14-cefa9e96a8ea"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",

@@ -40447,10 +40447,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "BT0TpXvMCfqcnsr7C0aJ2q5hEWg",
+      "mapId": "b971ee29-9cc8-47a0-9c9a-1d1d7890b75d",
+      "name": "$o$i$AF0 Rebellio",
+      "authorTimeMs": 47285,
+      "day": 8,
+      "monthYear": "2026-12",
+      "leaderboardUid": "c25304ba-f7f8-4760-ae14-cefa9e96a8ea",
+      "authorCount": 19,
+      "totalFinishers": 2879,
+      "pct": 0.7,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-07T21:31:27.132Z",
-  "medalsRefreshedAt": "2026-12-07T22:04:11.902Z",
+  "generatedAt": "2026-12-08T21:31:19.872Z",
+  "medalsRefreshedAt": "2026-12-08T22:03:36.220Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
