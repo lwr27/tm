@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T21:31:11.314Z",
+  "fetchedAt": "2026-12-09T21:31:13.706Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -72,6 +72,15 @@
       "day": 8,
       "monthYear": "2026-12",
       "leaderboardUid": "c25304ba-f7f8-4760-ae14-cefa9e96a8ea"
+    },
+    {
+      "mapUid": "mwHgKmeqr0iMwiyBsNQHXsk1PVk",
+      "mapId": "2c1e005f-5f9f-4648-b46e-92af79dac94a",
+      "name": "$n$o$c00Trading Paint$g $FFFft' Oclavukixus",
+      "authorTimeMs": 56145,
+      "day": 9,
+      "monthYear": "2026-12",
+      "leaderboardUid": "5291e202-8eac-43e0-ad32-c05d1b94d54e"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",
