@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T21:31:13.706Z",
+  "fetchedAt": "2026-12-10T21:31:09.486Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -81,6 +81,15 @@
       "day": 9,
       "monthYear": "2026-12",
       "leaderboardUid": "5291e202-8eac-43e0-ad32-c05d1b94d54e"
+    },
+    {
+      "mapUid": "QvOxg3bUA_zmI3_o0B5vyTFaC71",
+      "mapId": "8767b83f-9673-475f-8f2f-44f7c74fe232",
+      "name": "$930Salted $F92Caramel",
+      "authorTimeMs": 51749,
+      "day": 10,
+      "monthYear": "2026-12",
+      "leaderboardUid": "2968e905-a904-4bf9-874a-7e9aaae9a644"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",

@@ -40485,10 +40485,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "QvOxg3bUA_zmI3_o0B5vyTFaC71",
+      "mapId": "8767b83f-9673-475f-8f2f-44f7c74fe232",
+      "name": "$930Salted $F92Caramel",
+      "authorTimeMs": 51749,
+      "day": 10,
+      "monthYear": "2026-12",
+      "leaderboardUid": "2968e905-a904-4bf9-874a-7e9aaae9a644",
+      "authorCount": 121,
+      "totalFinishers": 2821,
+      "pct": 4.3,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-09T21:31:22.950Z",
-  "medalsRefreshedAt": "2026-12-09T22:04:42.071Z",
+  "generatedAt": "2026-12-10T21:31:21.254Z",
+  "medalsRefreshedAt": "2026-12-10T22:03:27.173Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
