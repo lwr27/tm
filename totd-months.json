@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T21:31:09.486Z",
+  "fetchedAt": "2026-12-11T21:31:08.809Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -90,6 +90,15 @@
       "day": 10,
       "monthYear": "2026-12",
       "leaderboardUid": "2968e905-a904-4bf9-874a-7e9aaae9a644"
+    },
+    {
+      "mapUid": "jSPSNmjewqT6BAMT7FAlWTtJn04",
+      "mapId": "54114cc9-995c-47ff-a4af-a6777580f199",
+      "name": "The Others",
+      "authorTimeMs": 41588,
+      "day": 11,
+      "monthYear": "2026-12",
+      "leaderboardUid": "f4cb62f2-11f2-4104-84db-e780c3e2c813"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",

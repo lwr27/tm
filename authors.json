@@ -40504,10 +40504,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "jSPSNmjewqT6BAMT7FAlWTtJn04",
+      "mapId": "54114cc9-995c-47ff-a4af-a6777580f199",
+      "name": "The Others",
+      "authorTimeMs": 41588,
+      "day": 11,
+      "monthYear": "2026-12",
+      "leaderboardUid": "f4cb62f2-11f2-4104-84db-e780c3e2c813",
+      "authorCount": 1849,
+      "totalFinishers": 3227,
+      "pct": 57.3,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-10T21:31:21.254Z",
-  "medalsRefreshedAt": "2026-12-10T22:03:27.173Z",
+  "generatedAt": "2026-12-11T21:31:42.797Z",
+  "medalsRefreshedAt": "2026-12-11T22:02:41.541Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
