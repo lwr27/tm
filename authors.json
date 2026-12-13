@@ -40542,10 +40542,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "VKHhEnPC3CyWnpWU9kFe9nni7Wd",
+      "mapId": "4425c08f-cc82-49b3-b8d8-a782ed50ac1c",
+      "name": "$fff$sFive percent pleasure ft sqweegel",
+      "authorTimeMs": 52167,
+      "day": 13,
+      "monthYear": "2026-12",
+      "leaderboardUid": "50862030-2ebd-4eb9-8238-24067339a7f7",
+      "authorCount": 199,
+      "totalFinishers": 2529,
+      "pct": 7.9,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-12T21:31:14.145Z",
-  "medalsRefreshedAt": "2026-12-12T22:02:15.253Z",
+  "generatedAt": "2026-12-13T21:31:17.056Z",
+  "medalsRefreshedAt": "2026-12-13T22:03:03.331Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
