@@ -39860,120 +39860,6 @@
       "verified": true
     },
     {
-      "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
-      "mapId": "fa5b84f9-4443-4b77-8cd4-e93a1d113829",
-      "name": "$7FD$s$iRally Lagoon",
-      "authorTimeMs": 40268,
-      "day": 1,
-      "monthYear": "2026-12",
-      "leaderboardUid": "87792fb7-f6b7-41ba-8324-c4098217de88",
-      "authorCount": 115,
-      "totalFinishers": 6496,
-      "pct": 1.8,
-      "playerHasAuthor": {
-        "XV27": false,
-        "TheBreaker0": false,
-        "Pho3nix_.": false
-      },
-      "authorCapped": false,
-      "verified": true
-    },
-    {
-      "mapUid": "mkbOnKw5WK4ik7oP41gxmpV6J7m",
-      "mapId": "b9fbdf54-cfd5-4fba-921a-e508e31b1f0a",
-      "name": "$BCD$s$iLost in the Echo $gft' votisx",
-      "authorTimeMs": 47928,
-      "day": 2,
-      "monthYear": "2026-12",
-      "leaderboardUid": "6156a2a0-1a16-4ce4-b00a-80905f88f163",
-      "authorCount": 442,
-      "totalFinishers": 7041,
-      "pct": 6.3,
-      "playerHasAuthor": {
-        "XV27": false,
-        "TheBreaker0": false,
-        "Pho3nix_.": false
-      },
-      "authorCapped": false,
-      "verified": true
-    },
-    {
-      "mapUid": "ys9j90gLDiNTTFACqqE5_0NdUoj",
-      "mapId": "bb7cf7eb-25cf-4b62-a1d9-d0b31d8adc05",
-      "name": "TACHELES ft' huebsch_af",
-      "authorTimeMs": 50974,
-      "day": 3,
-      "monthYear": "2026-12",
-      "leaderboardUid": "f2508ffc-7c3c-4056-ab53-e42aba9bd170",
-      "authorCount": 191,
-      "totalFinishers": 6449,
-      "pct": 3,
-      "playerHasAuthor": {
-        "XV27": false,
-        "TheBreaker0": false,
-        "Pho3nix_.": false
-      },
-      "authorCapped": false,
-      "verified": true
-    },
-    {
-      "mapUid": "m9fInIGgv6iMhUkedAd0ikM9pr9",
-      "mapId": "af010a59-81ea-4236-a760-8fdcead446f0",
-      "name": "$i$s$0C0Mind into Matter",
-      "authorTimeMs": 45554,
-      "day": 4,
-      "monthYear": "2026-12",
-      "leaderboardUid": "5e2d9989-ca8a-4859-988f-b74ca24acd0d",
-      "authorCount": 36,
-      "totalFinishers": 6844,
-      "pct": 0.5,
-      "playerHasAuthor": {
-        "XV27": false,
-        "TheBreaker0": false,
-        "Pho3nix_.": false
-      },
-      "authorCapped": false,
-      "verified": true
-    },
-    {
-      "mapUid": "yNOqsFyWomWku3toDsx0Z73Irb8",
-      "mapId": "193f4e78-b054-4734-b473-83c3c8e77941",
-      "name": "Vespertine ft' votisx",
-      "authorTimeMs": 44705,
-      "day": 5,
-      "monthYear": "2026-12",
-      "leaderboardUid": "aa35a54a-5e2d-4396-95f0-4ee1cf6d5455",
-      "authorCount": 177,
-      "totalFinishers": 5760,
-      "pct": 3.1,
-      "playerHasAuthor": {
-        "XV27": false,
-        "TheBreaker0": false,
-        "Pho3nix_.": false
-      },
-      "authorCapped": false,
-      "verified": true
-    },
-    {
-      "mapUid": "pJ4uxJIU2bTObSFoiqrXHazIth3",
-      "mapId": "f402f620-d02c-40c4-8dcc-990f1a592691",
-      "name": "Scrooge’s Ghosts",
-      "authorTimeMs": 38628,
-      "day": 6,
-      "monthYear": "2026-12",
-      "leaderboardUid": "06fce578-30ff-4dee-8487-70a014f4ad4c",
-      "authorCount": 1114,
-      "totalFinishers": 3653,
-      "pct": 30.5,
-      "playerHasAuthor": {
-        "XV27": false,
-        "TheBreaker0": false,
-        "Pho3nix_.": false
-      },
-      "authorCapped": false,
-      "verified": true
-    },
-    {
       "mapUid": "kK4Y9xueCwOAIUVuLeeBWPMPaQ8",
       "mapId": "5964940f-7ef3-4ab4-ae81-c55cbb280055",
       "name": "$C3CZ$89EG$3FFW$FFF - Frostbite",
@@ -40107,6 +39993,253 @@
       "verified": true
     },
     {
+      "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
+      "mapId": "fa5b84f9-4443-4b77-8cd4-e93a1d113829",
+      "name": "$7FD$s$iRally Lagoon",
+      "authorTimeMs": 40268,
+      "day": 1,
+      "monthYear": "2026-12",
+      "leaderboardUid": "87792fb7-f6b7-41ba-8324-c4098217de88",
+      "authorCount": 116,
+      "totalFinishers": 7150,
+      "pct": 1.6,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
+    },
+    {
+      "mapUid": "mkbOnKw5WK4ik7oP41gxmpV6J7m",
+      "mapId": "b9fbdf54-cfd5-4fba-921a-e508e31b1f0a",
+      "name": "$BCD$s$iLost in the Echo $gft' votisx",
+      "authorTimeMs": 47928,
+      "day": 2,
+      "monthYear": "2026-12",
+      "leaderboardUid": "6156a2a0-1a16-4ce4-b00a-80905f88f163",
+      "authorCount": 457,
+      "totalFinishers": 7818,
+      "pct": 5.8,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
+    },
+    {
+      "mapUid": "ys9j90gLDiNTTFACqqE5_0NdUoj",
+      "mapId": "bb7cf7eb-25cf-4b62-a1d9-d0b31d8adc05",
+      "name": "TACHELES ft' huebsch_af",
+      "authorTimeMs": 50974,
+      "day": 3,
+      "monthYear": "2026-12",
+      "leaderboardUid": "f2508ffc-7c3c-4056-ab53-e42aba9bd170",
+      "authorCount": 196,
+      "totalFinishers": 7188,
+      "pct": 2.7,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
+    },
+    {
+      "mapUid": "m9fInIGgv6iMhUkedAd0ikM9pr9",
+      "mapId": "af010a59-81ea-4236-a760-8fdcead446f0",
+      "name": "$i$s$0C0Mind into Matter",
+      "authorTimeMs": 45554,
+      "day": 4,
+      "monthYear": "2026-12",
+      "leaderboardUid": "5e2d9989-ca8a-4859-988f-b74ca24acd0d",
+      "authorCount": 37,
+      "totalFinishers": 7825,
+      "pct": 0.5,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
+    },
+    {
+      "mapUid": "yNOqsFyWomWku3toDsx0Z73Irb8",
+      "mapId": "193f4e78-b054-4734-b473-83c3c8e77941",
+      "name": "Vespertine ft' votisx",
+      "authorTimeMs": 44705,
+      "day": 5,
+      "monthYear": "2026-12",
+      "leaderboardUid": "aa35a54a-5e2d-4396-95f0-4ee1cf6d5455",
+      "authorCount": 186,
+      "totalFinishers": 7105,
+      "pct": 2.6,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
+    },
+    {
+      "mapUid": "pJ4uxJIU2bTObSFoiqrXHazIth3",
+      "mapId": "f402f620-d02c-40c4-8dcc-990f1a592691",
+      "name": "Scrooge’s Ghosts",
+      "authorTimeMs": 38628,
+      "day": 6,
+      "monthYear": "2026-12",
+      "leaderboardUid": "06fce578-30ff-4dee-8487-70a014f4ad4c",
+      "authorCount": 1827,
+      "totalFinishers": 7116,
+      "pct": 25.7,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
+    },
+    {
+      "mapUid": "yGezftFTFEx46_vMNgYueItfbSb",
+      "mapId": "de8ba92f-034a-4395-9ba7-9a2f365855e0",
+      "name": "$6fe$iPolar $fffIsle $6feft' $fffPrizzly",
+      "authorTimeMs": 42500,
+      "day": 7,
+      "monthYear": "2026-12",
+      "leaderboardUid": "beeee8ec-4427-49cc-9a46-4e348acc8241",
+      "authorCount": 310,
+      "totalFinishers": 6861,
+      "pct": 4.5,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
+    },
+    {
+      "mapUid": "BT0TpXvMCfqcnsr7C0aJ2q5hEWg",
+      "mapId": "b971ee29-9cc8-47a0-9c9a-1d1d7890b75d",
+      "name": "$o$i$AF0 Rebellio",
+      "authorTimeMs": 47285,
+      "day": 8,
+      "monthYear": "2026-12",
+      "leaderboardUid": "c25304ba-f7f8-4760-ae14-cefa9e96a8ea",
+      "authorCount": 47,
+      "totalFinishers": 6559,
+      "pct": 0.7,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
+    },
+    {
+      "mapUid": "mwHgKmeqr0iMwiyBsNQHXsk1PVk",
+      "mapId": "2c1e005f-5f9f-4648-b46e-92af79dac94a",
+      "name": "$n$o$c00Trading Paint$g $FFFft' Oclavukixus",
+      "authorTimeMs": 56145,
+      "day": 9,
+      "monthYear": "2026-12",
+      "leaderboardUid": "5291e202-8eac-43e0-ad32-c05d1b94d54e",
+      "authorCount": 181,
+      "totalFinishers": 6386,
+      "pct": 2.8,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
+    },
+    {
+      "mapUid": "QvOxg3bUA_zmI3_o0B5vyTFaC71",
+      "mapId": "8767b83f-9673-475f-8f2f-44f7c74fe232",
+      "name": "$930Salted $F92Caramel",
+      "authorTimeMs": 51749,
+      "day": 10,
+      "monthYear": "2026-12",
+      "leaderboardUid": "2968e905-a904-4bf9-874a-7e9aaae9a644",
+      "authorCount": 241,
+      "totalFinishers": 6661,
+      "pct": 3.6,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
+    },
+    {
+      "mapUid": "jSPSNmjewqT6BAMT7FAlWTtJn04",
+      "mapId": "54114cc9-995c-47ff-a4af-a6777580f199",
+      "name": "The Others",
+      "authorTimeMs": 41588,
+      "day": 11,
+      "monthYear": "2026-12",
+      "leaderboardUid": "f4cb62f2-11f2-4104-84db-e780c3e2c813",
+      "authorCount": 3778,
+      "totalFinishers": 7256,
+      "pct": 52.1,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
+    },
+    {
+      "mapUid": "VfUJQJliTuSfwooheDUupt3Kyk4",
+      "mapId": "6f0792e1-09bb-4c12-99fa-498c2dc399b3",
+      "name": "$669Gottloser Drip $zfeat BrenTM",
+      "authorTimeMs": 47378,
+      "day": 12,
+      "monthYear": "2026-12",
+      "leaderboardUid": "df1aa73d-7317-45b1-96ed-8085ca65e0d4",
+      "authorCount": 201,
+      "totalFinishers": 5826,
+      "pct": 3.5,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
+    },
+    {
+      "mapUid": "VKHhEnPC3CyWnpWU9kFe9nni7Wd",
+      "mapId": "4425c08f-cc82-49b3-b8d8-a782ed50ac1c",
+      "name": "$fff$sFive percent pleasure ft sqweegel",
+      "authorTimeMs": 52167,
+      "day": 13,
+      "monthYear": "2026-12",
+      "leaderboardUid": "50862030-2ebd-4eb9-8238-24067339a7f7",
+      "authorCount": 237,
+      "totalFinishers": 2997,
+      "pct": 7.9,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
+    },
+    {
       "mapUid": "_mhf2U1Mp2RnBPKWSOWbhQdPNyf",
       "mapId": "91fc6df6-c8de-4be0-9683-381dab036d0f",
       "name": "$BDE$S$ISnowCat",
@@ -40114,9 +40247,9 @@
       "day": 14,
       "monthYear": "2026-11",
       "leaderboardUid": "75197351-ae98-41d3-bc36-efa56a095f96",
-      "authorCount": 189,
-      "totalFinishers": 8071,
-      "pct": 2.3,
+      "authorCount": 191,
+      "totalFinishers": 8112,
+      "pct": 2.4,
       "playerHasAuthor": {
         "XV27": false,
         "TheBreaker0": false,
@@ -40133,8 +40266,8 @@
       "day": 15,
       "monthYear": "2026-11",
       "leaderboardUid": "266bd510-6016-4e80-8124-f06eb9cdf3f9",
-      "authorCount": 248,
-      "totalFinishers": 6859,
+      "authorCount": 251,
+      "totalFinishers": 6892,
       "pct": 3.6,
       "playerHasAuthor": {
         "XV27": false,
@@ -40153,8 +40286,8 @@
       "monthYear": "2026-11",
       "leaderboardUid": "d1d21aef-09bc-4bad-9d7a-15c2ee5f90d2",
       "authorCount": 101,
-      "totalFinishers": 8048,
-      "pct": 1.3,
+      "totalFinishers": 8113,
+      "pct": 1.2,
       "playerHasAuthor": {
         "XV27": false,
         "TheBreaker0": false,
@@ -40171,8 +40304,8 @@
       "day": 17,
       "monthYear": "2026-11",
       "leaderboardUid": "750b4db5-62b0-4174-8738-44905e9174cf",
-      "authorCount": 900,
-      "totalFinishers": 7985,
+      "authorCount": 904,
+      "totalFinishers": 8034,
       "pct": 11.3,
       "playerHasAuthor": {
         "XV27": false,
@@ -40191,7 +40324,7 @@
       "monthYear": "2026-11",
       "leaderboardUid": "e0875673-6831-44b3-bd44-c502a2bc13d3",
       "authorCount": 123,
-      "totalFinishers": 7376,
+      "totalFinishers": 7428,
       "pct": 1.7,
       "playerHasAuthor": {
         "XV27": false,
@@ -40209,8 +40342,8 @@
       "day": 19,
       "monthYear": "2026-11",
       "leaderboardUid": "7e3d2635-200f-46d4-8fc5-b39a6505f065",
-      "authorCount": 8,
-      "totalFinishers": 6698,
+      "authorCount": 9,
+      "totalFinishers": 6754,
       "pct": 0.1,
       "playerHasAuthor": {
         "XV27": false,
@@ -40228,8 +40361,8 @@
       "day": 20,
       "monthYear": "2026-11",
       "leaderboardUid": "dbad9360-b4ec-427b-b3df-b2ad45b0ab70",
-      "authorCount": 152,
-      "totalFinishers": 6922,
+      "authorCount": 154,
+      "totalFinishers": 6974,
       "pct": 2.2,
       "playerHasAuthor": {
         "XV27": false,
@@ -40248,7 +40381,7 @@
       "monthYear": "2026-11",
       "leaderboardUid": "909cbaa7-9c85-4d80-b781-b4e16e2d3ba7",
       "authorCount": 11,
-      "totalFinishers": 6405,
+      "totalFinishers": 6469,
       "pct": 0.2,
       "playerHasAuthor": {
         "XV27": false,
@@ -40266,8 +40399,8 @@
       "day": 22,
       "monthYear": "2026-11",
       "leaderboardUid": "cc0568c4-0200-4a32-b048-89b81d925a1e",
-      "authorCount": 1133,
-      "totalFinishers": 6187,
+      "authorCount": 1143,
+      "totalFinishers": 6247,
       "pct": 18.3,
       "playerHasAuthor": {
         "XV27": false,
@@ -40285,9 +40418,9 @@
       "day": 23,
       "monthYear": "2026-11",
       "leaderboardUid": "bed30865-4c08-48e0-ba55-19213fa1a4d2",
-      "authorCount": 209,
-      "totalFinishers": 6218,
-      "pct": 3.4,
+      "authorCount": 210,
+      "totalFinishers": 6279,
+      "pct": 3.3,
       "playerHasAuthor": {
         "XV27": false,
         "TheBreaker0": false,
@@ -40305,7 +40438,7 @@
       "monthYear": "2026-11",
       "leaderboardUid": "c00f1781-a8a8-4f43-9327-2cf540d07d66",
       "authorCount": 87,
-      "totalFinishers": 7161,
+      "totalFinishers": 7242,
       "pct": 1.2,
       "playerHasAuthor": {
         "XV27": false,
@@ -40323,8 +40456,8 @@
       "day": 25,
       "monthYear": "2026-11",
       "leaderboardUid": "21592187-9b16-4810-ab8f-0935e2dde442",
-      "authorCount": 357,
-      "totalFinishers": 6612,
+      "authorCount": 361,
+      "totalFinishers": 6687,
       "pct": 5.4,
       "playerHasAuthor": {
         "XV27": false,
@@ -40342,8 +40475,8 @@
       "day": 26,
       "monthYear": "2026-11",
       "leaderboardUid": "3e96b6da-2077-4f38-9a0b-522a368a9269",
-      "authorCount": 54,
-      "totalFinishers": 5748,
+      "authorCount": 55,
+      "totalFinishers": 5840,
       "pct": 0.9,
       "playerHasAuthor": {
         "XV27": false,
@@ -40361,9 +40494,9 @@
       "day": 27,
       "monthYear": "2026-11",
       "leaderboardUid": "8817caae-3a4a-47f7-92cd-ee41bc132674",
-      "authorCount": 910,
-      "totalFinishers": 7026,
-      "pct": 13,
+      "authorCount": 919,
+      "totalFinishers": 7138,
+      "pct": 12.9,
       "playerHasAuthor": {
         "XV27": false,
         "TheBreaker0": false,
@@ -40380,8 +40513,8 @@
       "day": 28,
       "monthYear": "2026-11",
       "leaderboardUid": "cb09841f-9328-4953-abb6-0a73572ca9c2",
-      "authorCount": 105,
-      "totalFinishers": 6889,
+      "authorCount": 106,
+      "totalFinishers": 7007,
       "pct": 1.5,
       "playerHasAuthor": {
         "XV27": false,
@@ -40399,9 +40532,9 @@
       "day": 29,
       "monthYear": "2026-11",
       "leaderboardUid": "9d69818e-5bab-4154-9991-8f25043795bb",
-      "authorCount": 779,
-      "totalFinishers": 6073,
-      "pct": 12.8,
+      "authorCount": 788,
+      "totalFinishers": 6197,
+      "pct": 12.7,
       "playerHasAuthor": {
         "XV27": false,
         "TheBreaker0": false,
@@ -40418,142 +40551,9 @@
       "day": 30,
       "monthYear": "2026-11",
       "leaderboardUid": "63287cfa-569f-40c4-a103-cc5d1b6d5e65",
-      "authorCount": 468,
-      "totalFinishers": 6190,
-      "pct": 7.6,
-      "playerHasAuthor": {
-        "XV27": false,
-        "TheBreaker0": false,
-        "Pho3nix_.": false
-      },
-      "authorCapped": false,
-      "verified": true
-    },
-    {
-      "mapUid": "yGezftFTFEx46_vMNgYueItfbSb",
-      "mapId": "de8ba92f-034a-4395-9ba7-9a2f365855e0",
-      "name": "$6fe$iPolar $fffIsle $6feft' $fffPrizzly",
-      "authorTimeMs": 42500,
-      "day": 7,
-      "monthYear": "2026-12",
-      "leaderboardUid": "beeee8ec-4427-49cc-9a46-4e348acc8241",
-      "authorCount": 168,
-      "totalFinishers": 2866,
-      "pct": 5.9,
-      "playerHasAuthor": {
-        "XV27": false,
-        "TheBreaker0": false,
-        "Pho3nix_.": false
-      },
-      "authorCapped": false,
-      "verified": true
-    },
-    {
-      "mapUid": "BT0TpXvMCfqcnsr7C0aJ2q5hEWg",
-      "mapId": "b971ee29-9cc8-47a0-9c9a-1d1d7890b75d",
-      "name": "$o$i$AF0 Rebellio",
-      "authorTimeMs": 47285,
-      "day": 8,
-      "monthYear": "2026-12",
-      "leaderboardUid": "c25304ba-f7f8-4760-ae14-cefa9e96a8ea",
-      "authorCount": 19,
-      "totalFinishers": 2879,
-      "pct": 0.7,
-      "playerHasAuthor": {
-        "XV27": false,
-        "TheBreaker0": false,
-        "Pho3nix_.": false
-      },
-      "authorCapped": false,
-      "verified": true
-    },
-    {
-      "mapUid": "mwHgKmeqr0iMwiyBsNQHXsk1PVk",
-      "mapId": "2c1e005f-5f9f-4648-b46e-92af79dac94a",
-      "name": "$n$o$c00Trading Paint$g $FFFft' Oclavukixus",
-      "authorTimeMs": 56145,
-      "day": 9,
-      "monthYear": "2026-12",
-      "leaderboardUid": "5291e202-8eac-43e0-ad32-c05d1b94d54e",
-      "authorCount": 99,
-      "totalFinishers": 2672,
-      "pct": 3.7,
-      "playerHasAuthor": {
-        "XV27": false,
-        "TheBreaker0": false,
-        "Pho3nix_.": false
-      },
-      "authorCapped": false,
-      "verified": true
-    },
-    {
-      "mapUid": "QvOxg3bUA_zmI3_o0B5vyTFaC71",
-      "mapId": "8767b83f-9673-475f-8f2f-44f7c74fe232",
-      "name": "$930Salted $F92Caramel",
-      "authorTimeMs": 51749,
-      "day": 10,
-      "monthYear": "2026-12",
-      "leaderboardUid": "2968e905-a904-4bf9-874a-7e9aaae9a644",
-      "authorCount": 121,
-      "totalFinishers": 2821,
-      "pct": 4.3,
-      "playerHasAuthor": {
-        "XV27": false,
-        "TheBreaker0": false,
-        "Pho3nix_.": false
-      },
-      "authorCapped": false,
-      "verified": true
-    },
-    {
-      "mapUid": "jSPSNmjewqT6BAMT7FAlWTtJn04",
-      "mapId": "54114cc9-995c-47ff-a4af-a6777580f199",
-      "name": "The Others",
-      "authorTimeMs": 41588,
-      "day": 11,
-      "monthYear": "2026-12",
-      "leaderboardUid": "f4cb62f2-11f2-4104-84db-e780c3e2c813",
-      "authorCount": 1849,
-      "totalFinishers": 3227,
-      "pct": 57.3,
-      "playerHasAuthor": {
-        "XV27": false,
-        "TheBreaker0": false,
-        "Pho3nix_.": false
-      },
-      "authorCapped": false,
-      "verified": true
-    },
-    {
-      "mapUid": "VfUJQJliTuSfwooheDUupt3Kyk4",
-      "mapId": "6f0792e1-09bb-4c12-99fa-498c2dc399b3",
-      "name": "$669Gottloser Drip $zfeat BrenTM",
-      "authorTimeMs": 47378,
-      "day": 12,
-      "monthYear": "2026-12",
-      "leaderboardUid": "df1aa73d-7317-45b1-96ed-8085ca65e0d4",
-      "authorCount": 104,
-      "totalFinishers": 2732,
-      "pct": 3.8,
-      "playerHasAuthor": {
-        "XV27": false,
-        "TheBreaker0": false,
-        "Pho3nix_.": false
-      },
-      "authorCapped": false,
-      "verified": true
-    },
-    {
-      "mapUid": "VKHhEnPC3CyWnpWU9kFe9nni7Wd",
-      "mapId": "4425c08f-cc82-49b3-b8d8-a782ed50ac1c",
-      "name": "$fff$sFive percent pleasure ft sqweegel",
-      "authorTimeMs": 52167,
-      "day": 13,
-      "monthYear": "2026-12",
-      "leaderboardUid": "50862030-2ebd-4eb9-8238-24067339a7f7",
-      "authorCount": 199,
-      "totalFinishers": 2529,
-      "pct": 7.9,
+      "authorCount": 473,
+      "totalFinishers": 6354,
+      "pct": 7.4,
       "playerHasAuthor": {
         "XV27": false,
         "TheBreaker0": false,
@@ -40563,7 +40563,7 @@
       "verified": true
     }
   ],
-  "generatedAt": "2026-12-13T21:31:17.056Z",
+  "generatedAt": "2026-12-14T00:08:09.191Z",
   "medalsRefreshedAt": "2026-12-13T22:03:03.331Z",
   "medalEvents": [
     {
