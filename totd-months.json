@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T21:31:08.914Z",
+  "fetchedAt": "2026-12-15T21:31:06.761Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -126,6 +126,15 @@
       "day": 14,
       "monthYear": "2026-12",
       "leaderboardUid": "2aaf31e1-56a7-4d4c-a038-b319a40b6c0c"
+    },
+    {
+      "mapUid": "ny9yFrNeYJB9GYOPXdLnEFpL4u5",
+      "mapId": "6c6950c8-1799-4402-bf53-46cdcd928d6c",
+      "name": "$o$000VMC - $FFFDecember $D13ECHOES",
+      "authorTimeMs": 43985,
+      "day": 15,
+      "monthYear": "2026-12",
+      "leaderboardUid": "d880e9a4-a0d4-4637-b9d4-1976bab7a50d"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",
