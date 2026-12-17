@@ -23692,6 +23692,16 @@
       ],
       "env": "Stadium",
       "mxid": 375790
+    },
+    "ptzSYOVHKpbYTEZp_z0nABHe9G9": {
+      "found": true,
+      "name": "[NN] - Harp",
+      "tags": [
+        "Scenery",
+        "Nascar"
+      ],
+      "env": "GreenCoast",
+      "mxid": 373170
     }
   }
 }
