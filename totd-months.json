@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T21:31:06.855Z",
+  "fetchedAt": "2026-12-18T21:31:19.503Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -153,6 +153,15 @@
       "day": 17,
       "monthYear": "2026-12",
       "leaderboardUid": "1bd4df07-bded-4b98-bd43-5926ef96922d"
+    },
+    {
+      "mapUid": "DeJxHVwrr7EhhhObMECur0Bs6Na",
+      "mapId": "1d9e372e-0ab3-422b-b57d-bdb3ab57da7a",
+      "name": "Mistletoe Mirage [CE]",
+      "authorTimeMs": 54108,
+      "day": 18,
+      "monthYear": "2026-12",
+      "leaderboardUid": "f8297688-950a-4bab-8e2c-64e9bf04ee2a"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",
