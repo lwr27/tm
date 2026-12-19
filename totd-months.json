@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T21:31:19.503Z",
+  "fetchedAt": "2026-12-19T21:31:15.176Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -162,6 +162,15 @@
       "day": 18,
       "monthYear": "2026-12",
       "leaderboardUid": "f8297688-950a-4bab-8e2c-64e9bf04ee2a"
+    },
+    {
+      "mapUid": "lfdovGPLKxKfKqjiM9s8jaYr_Bi",
+      "mapId": "0ef54e0e-2c3c-4a44-aad5-c41b95fcb6ae",
+      "name": "A Moment Apart",
+      "authorTimeMs": 54384,
+      "day": 19,
+      "monthYear": "2026-12",
+      "leaderboardUid": "77a51dd1-752d-4503-aae1-00087c3a20d9"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",

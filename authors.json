@@ -40656,10 +40656,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "lfdovGPLKxKfKqjiM9s8jaYr_Bi",
+      "mapId": "0ef54e0e-2c3c-4a44-aad5-c41b95fcb6ae",
+      "name": "A Moment Apart",
+      "authorTimeMs": 54384,
+      "day": 19,
+      "monthYear": "2026-12",
+      "leaderboardUid": "77a51dd1-752d-4503-aae1-00087c3a20d9",
+      "authorCount": 40,
+      "totalFinishers": 2463,
+      "pct": 1.6,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-18T21:31:39.218Z",
-  "medalsRefreshedAt": "2026-12-18T22:04:34.155Z",
+  "generatedAt": "2026-12-19T21:31:23.965Z",
+  "medalsRefreshedAt": "2026-12-19T22:04:19.503Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
