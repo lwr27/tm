@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T21:31:12.985Z",
+  "fetchedAt": "2026-12-21T21:31:11.620Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -180,6 +180,15 @@
       "day": 20,
       "monthYear": "2026-12",
       "leaderboardUid": "66818d64-6801-4853-bdb7-afb6e27f01c5"
+    },
+    {
+      "mapUid": "2ym1wIvJxw6LpyvtoOwYEMGyyw7",
+      "mapId": "32969356-c7a2-4572-9085-497bcc7131b4",
+      "name": "$s$i$n$CCALeave Out All The Rest",
+      "authorTimeMs": 51353,
+      "day": 21,
+      "monthYear": "2026-12",
+      "leaderboardUid": "210f9b99-272c-4d05-b23a-fcc1c2273caf"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",

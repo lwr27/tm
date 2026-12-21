@@ -40694,10 +40694,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "2ym1wIvJxw6LpyvtoOwYEMGyyw7",
+      "mapId": "32969356-c7a2-4572-9085-497bcc7131b4",
+      "name": "$s$i$n$CCALeave Out All The Rest",
+      "authorTimeMs": 51353,
+      "day": 21,
+      "monthYear": "2026-12",
+      "leaderboardUid": "210f9b99-272c-4d05-b23a-fcc1c2273caf",
+      "authorCount": 68,
+      "totalFinishers": 2904,
+      "pct": 2.3,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-21T00:07:50.868Z",
-  "medalsRefreshedAt": "2026-12-20T22:04:17.424Z",
+  "generatedAt": "2026-12-21T21:31:20.090Z",
+  "medalsRefreshedAt": "2026-12-21T22:03:09.209Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",

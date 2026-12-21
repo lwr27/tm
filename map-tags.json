@@ -23726,6 +23726,16 @@
       "tags": [],
       "env": null,
       "mxid": null
+    },
+    "2ym1wIvJxw6LpyvtoOwYEMGyyw7": {
+      "found": true,
+      "name": "Leave Out All The Rest",
+      "tags": [
+        "Dirt",
+        "Scenery"
+      ],
+      "env": "Stadium",
+      "mxid": 374912
     }
   }
 }
