@@ -40713,10 +40713,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "4js5tldVlh5s9VyXRj7MvHX9pcj",
+      "mapId": "b5e65cf2-4305-494a-b87f-357033edbf69",
+      "name": "$z$s$7DFWinter $FFFSolstice $FF0(CE)",
+      "authorTimeMs": 40917,
+      "day": 22,
+      "monthYear": "2026-12",
+      "leaderboardUid": "d98b90c6-3ca6-4dfe-9043-bcaf7757b026",
+      "authorCount": 407,
+      "totalFinishers": 2293,
+      "pct": 17.7,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-21T21:31:20.090Z",
-  "medalsRefreshedAt": "2026-12-21T22:03:09.209Z",
+  "generatedAt": "2026-12-22T21:31:32.512Z",
+  "medalsRefreshedAt": "2026-12-22T22:03:45.363Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
