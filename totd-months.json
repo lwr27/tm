@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T21:31:13.498Z",
+  "fetchedAt": "2026-12-23T21:31:11.582Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -198,6 +198,15 @@
       "day": 22,
       "monthYear": "2026-12",
       "leaderboardUid": "d98b90c6-3ca6-4dfe-9043-bcaf7757b026"
+    },
+    {
+      "mapUid": "0jLAGCot_P0daJDAG1D2UhvSbQ1",
+      "mapId": "45e3b84b-1d65-452f-99d3-37ad0a2d690f",
+      "name": "$s$fffPingüino $06cft' PPH",
+      "authorTimeMs": 42278,
+      "day": 23,
+      "monthYear": "2026-12",
+      "leaderboardUid": "5c496058-b55d-47d5-9e73-65441793c13f"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",

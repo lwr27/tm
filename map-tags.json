@@ -23742,6 +23742,17 @@
       "tags": [],
       "env": null,
       "mxid": null
+    },
+    "0jLAGCot_P0daJDAG1D2UhvSbQ1": {
+      "found": true,
+      "name": "Pingüino ft' PPH",
+      "tags": [
+        "Tech",
+        "Grass",
+        "Plastic"
+      ],
+      "env": "Stadium",
+      "mxid": 377536
     }
   }
 }

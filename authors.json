@@ -40732,10 +40732,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "0jLAGCot_P0daJDAG1D2UhvSbQ1",
+      "mapId": "45e3b84b-1d65-452f-99d3-37ad0a2d690f",
+      "name": "$s$fffPingüino $06cft' PPH",
+      "authorTimeMs": 42278,
+      "day": 23,
+      "monthYear": "2026-12",
+      "leaderboardUid": "5c496058-b55d-47d5-9e73-65441793c13f",
+      "authorCount": 240,
+      "totalFinishers": 2621,
+      "pct": 9.2,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-22T21:31:32.512Z",
-  "medalsRefreshedAt": "2026-12-22T22:03:45.363Z",
+  "generatedAt": "2026-12-23T21:31:25.196Z",
+  "medalsRefreshedAt": "2026-12-23T22:03:25.938Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
