@@ -40751,10 +40751,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "MF6mMZ9IiQl0pj70NGuIwiU2jK8",
+      "mapId": "b5ecef1b-26c9-4f9c-bd2f-7ddd9c6e6915",
+      "name": "$fffAC$f00P$fff#24 - BAKED $f00ft'$fff Ealipse",
+      "authorTimeMs": 49144,
+      "day": 24,
+      "monthYear": "2026-12",
+      "leaderboardUid": "7855c183-d7d8-4f9c-a302-4a4d0415031c",
+      "authorCount": 66,
+      "totalFinishers": 1725,
+      "pct": 3.8,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-23T21:31:25.196Z",
-  "medalsRefreshedAt": "2026-12-23T22:03:25.938Z",
+  "generatedAt": "2026-12-24T21:31:33.339Z",
+  "medalsRefreshedAt": "2026-12-24T22:02:33.795Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
