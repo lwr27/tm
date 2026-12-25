@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T21:31:25.612Z",
+  "fetchedAt": "2026-12-25T21:31:18.022Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -216,6 +216,15 @@
       "day": 24,
       "monthYear": "2026-12",
       "leaderboardUid": "7855c183-d7d8-4f9c-a302-4a4d0415031c"
+    },
+    {
+      "mapUid": "6gFDoj9I04y1n_gC93gSQQkyHB7",
+      "mapId": "99ee2d18-1d4b-4fc1-9269-390dcfa8c3de",
+      "name": "Noel Is Beautifull",
+      "authorTimeMs": 45798,
+      "day": 25,
+      "monthYear": "2026-12",
+      "leaderboardUid": "35e44ee3-b940-4be6-90dc-ca0338ef5fac"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",

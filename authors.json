@@ -40770,10 +40770,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "6gFDoj9I04y1n_gC93gSQQkyHB7",
+      "mapId": "99ee2d18-1d4b-4fc1-9269-390dcfa8c3de",
+      "name": "Noel Is Beautifull",
+      "authorTimeMs": 45798,
+      "day": 25,
+      "monthYear": "2026-12",
+      "leaderboardUid": "35e44ee3-b940-4be6-90dc-ca0338ef5fac",
+      "authorCount": 515,
+      "totalFinishers": 2121,
+      "pct": 24.3,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-24T21:31:33.339Z",
-  "medalsRefreshedAt": "2026-12-24T22:02:33.795Z",
+  "generatedAt": "2026-12-25T21:31:43.299Z",
+  "medalsRefreshedAt": "2026-12-25T22:04:39.370Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
