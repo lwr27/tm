@@ -40789,10 +40789,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "oaLMbeD_OlgZ2lJpNIBIaOK4G75",
+      "mapId": "acfc3964-830c-46ab-b89f-8cdabbd2d5e1",
+      "name": "$o$F44C$E44a$D44th$C44a$B44rs$A44i$944s$z$FFF ft' Sven",
+      "authorTimeMs": 45391,
+      "day": 26,
+      "monthYear": "2026-12",
+      "leaderboardUid": "c3bc5336-b09e-44fa-a7b5-7a829c547d69",
+      "authorCount": 35,
+      "totalFinishers": 2377,
+      "pct": 1.5,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-25T21:31:43.299Z",
-  "medalsRefreshedAt": "2026-12-25T22:04:39.370Z",
+  "generatedAt": "2026-12-26T21:31:22.000Z",
+  "medalsRefreshedAt": "2026-12-26T22:05:17.515Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
