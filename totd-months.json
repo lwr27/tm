@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T21:31:13.296Z",
+  "fetchedAt": "2026-12-27T21:31:22.694Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -234,6 +234,15 @@
       "day": 26,
       "monthYear": "2026-12",
       "leaderboardUid": "c3bc5336-b09e-44fa-a7b5-7a829c547d69"
+    },
+    {
+      "mapUid": "5eaUPCgxYu35E0jUD2ni9ELO7c7",
+      "mapId": "64956a39-0413-4740-af85-f8b8f0e03f8a",
+      "name": "$g$o$0C6Grass $39FWobble ",
+      "authorTimeMs": 40512,
+      "day": 27,
+      "monthYear": "2026-12",
+      "leaderboardUid": "e68c8e3e-ae85-4279-9a17-3c2d1dee9ce3"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",

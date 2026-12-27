@@ -40808,10 +40808,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "5eaUPCgxYu35E0jUD2ni9ELO7c7",
+      "mapId": "64956a39-0413-4740-af85-f8b8f0e03f8a",
+      "name": "$g$o$0C6Grass $39FWobble ",
+      "authorTimeMs": 40512,
+      "day": 27,
+      "monthYear": "2026-12",
+      "leaderboardUid": "e68c8e3e-ae85-4279-9a17-3c2d1dee9ce3",
+      "authorCount": 579,
+      "totalFinishers": 2835,
+      "pct": 20.4,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-26T21:31:22.000Z",
-  "medalsRefreshedAt": "2026-12-26T22:05:17.515Z",
+  "generatedAt": "2026-12-27T21:31:47.831Z",
+  "medalsRefreshedAt": "2026-12-27T22:04:48.769Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
