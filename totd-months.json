@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T21:31:22.694Z",
+  "fetchedAt": "2026-12-28T21:31:12.738Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -243,6 +243,15 @@
       "day": 27,
       "monthYear": "2026-12",
       "leaderboardUid": "e68c8e3e-ae85-4279-9a17-3c2d1dee9ce3"
+    },
+    {
+      "mapUid": "Qn3BHuYDAwnb0rRgBbNTjRyEEpk",
+      "mapId": "268a8d39-bac3-40f9-b32e-6443f5d80994",
+      "name": "$702Carmin",
+      "authorTimeMs": 47613,
+      "day": 28,
+      "monthYear": "2026-12",
+      "leaderboardUid": "a32d644d-a0d3-4841-a203-94672ec95f8c"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",

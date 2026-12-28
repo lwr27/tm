@@ -23787,6 +23787,16 @@
       "tags": [],
       "env": null,
       "mxid": null
+    },
+    "Qn3BHuYDAwnb0rRgBbNTjRyEEpk": {
+      "found": true,
+      "name": "Carmin",
+      "tags": [
+        "SpeedTech",
+        "Competitive"
+      ],
+      "env": "BlueBay",
+      "mxid": 361566
     }
   }
 }

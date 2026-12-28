@@ -40827,10 +40827,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "Qn3BHuYDAwnb0rRgBbNTjRyEEpk",
+      "mapId": "268a8d39-bac3-40f9-b32e-6443f5d80994",
+      "name": "$702Carmin",
+      "authorTimeMs": 47613,
+      "day": 28,
+      "monthYear": "2026-12",
+      "leaderboardUid": "a32d644d-a0d3-4841-a203-94672ec95f8c",
+      "authorCount": 885,
+      "totalFinishers": 2976,
+      "pct": 29.7,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-28T00:07:58.767Z",
-  "medalsRefreshedAt": "2026-12-27T22:04:48.769Z",
+  "generatedAt": "2026-12-28T21:31:37.241Z",
+  "medalsRefreshedAt": "2026-12-28T22:03:51.788Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
