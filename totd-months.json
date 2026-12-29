@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T21:31:12.738Z",
+  "fetchedAt": "2026-12-29T21:31:15.096Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -252,6 +252,15 @@
       "day": 28,
       "monthYear": "2026-12",
       "leaderboardUid": "a32d644d-a0d3-4841-a203-94672ec95f8c"
+    },
+    {
+      "mapUid": "eX0fMvFowFM1mJr758QS1OpDjEk",
+      "mapId": "c78a8853-35d8-45c5-a71a-1fea9fc45f84",
+      "name": "$f30The Fallen $fffCE",
+      "authorTimeMs": 49814,
+      "day": 29,
+      "monthYear": "2026-12",
+      "leaderboardUid": "0a3ddd46-7d00-4354-8d30-7b10b2d94bc1"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",

@@ -23797,6 +23797,15 @@
       ],
       "env": "BlueBay",
       "mxid": 361566
+    },
+    "eX0fMvFowFM1mJr758QS1OpDjEk": {
+      "found": true,
+      "name": "The Fallen CE",
+      "tags": [
+        "FullSpeed"
+      ],
+      "env": "Stadium",
+      "mxid": 317215
     }
   }
 }

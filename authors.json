@@ -40846,10 +40846,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "eX0fMvFowFM1mJr758QS1OpDjEk",
+      "mapId": "c78a8853-35d8-45c5-a71a-1fea9fc45f84",
+      "name": "$f30The Fallen $fffCE",
+      "authorTimeMs": 49814,
+      "day": 29,
+      "monthYear": "2026-12",
+      "leaderboardUid": "0a3ddd46-7d00-4354-8d30-7b10b2d94bc1",
+      "authorCount": 4,
+      "totalFinishers": 2594,
+      "pct": 0.2,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-28T21:31:37.241Z",
-  "medalsRefreshedAt": "2026-12-28T22:03:51.788Z",
+  "generatedAt": "2026-12-29T21:31:23.035Z",
+  "medalsRefreshedAt": "2026-12-29T22:02:32.755Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",
