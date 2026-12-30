@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T21:31:15.096Z",
+  "fetchedAt": "2026-12-30T21:31:23.897Z",
   "maps": [
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
@@ -261,6 +261,15 @@
       "day": 29,
       "monthYear": "2026-12",
       "leaderboardUid": "0a3ddd46-7d00-4354-8d30-7b10b2d94bc1"
+    },
+    {
+      "mapUid": "6dzbQwgzHUUo9TgFOFgcV10y0PU",
+      "mapId": "810ca8a6-87d4-4334-8df5-29c8c8d1cfad",
+      "name": "TSE - Heroes die too ft' Sirius & Luca",
+      "authorTimeMs": 56191,
+      "day": 30,
+      "monthYear": "2026-12",
+      "leaderboardUid": "60008ac6-6890-417e-a615-ef1b130f0148"
     },
     {
       "mapUid": "eqYkZnUT__552a2wq1MFdMR2nZj",
