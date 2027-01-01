@@ -40903,10 +40903,29 @@
       },
       "authorCapped": false,
       "verified": true
+    },
+    {
+      "mapUid": "pxBDQ2QuuhCCYtsKoRuaJMn80Ng",
+      "mapId": "f5ade58c-2f95-4786-a7fb-a4fe67c52c86",
+      "name": "$s$o$00FFalling $F60with $00FStyle $FFF$i feat Nolafus",
+      "authorTimeMs": 37954,
+      "day": 1,
+      "monthYear": "2027-01",
+      "leaderboardUid": "4b4159e9-b4df-4b40-82ce-30398665cb74",
+      "authorCount": 43,
+      "totalFinishers": 2085,
+      "pct": 2.1,
+      "playerHasAuthor": {
+        "XV27": false,
+        "TheBreaker0": false,
+        "Pho3nix_.": false
+      },
+      "authorCapped": false,
+      "verified": true
     }
   ],
-  "generatedAt": "2026-12-31T21:31:18.292Z",
-  "medalsRefreshedAt": "2026-12-31T22:03:41.920Z",
+  "generatedAt": "2027-01-01T21:31:15.404Z",
+  "medalsRefreshedAt": "2027-01-01T22:03:16.026Z",
   "medalEvents": [
     {
       "key": "XV27|ka8SCMvOV4xPnHT_FN3pKPE2SQi",

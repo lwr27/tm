@@ -1,6 +1,15 @@
 {
-  "fetchedAt": "2026-12-31T21:31:06.988Z",
+  "fetchedAt": "2027-01-01T21:31:07.025Z",
   "maps": [
+    {
+      "mapUid": "pxBDQ2QuuhCCYtsKoRuaJMn80Ng",
+      "mapId": "f5ade58c-2f95-4786-a7fb-a4fe67c52c86",
+      "name": "$s$o$00FFalling $F60with $00FStyle $FFF$i feat Nolafus",
+      "authorTimeMs": 37954,
+      "day": 1,
+      "monthYear": "2027-01",
+      "leaderboardUid": "4b4159e9-b4df-4b40-82ce-30398665cb74"
+    },
     {
       "mapUid": "G80CAn38RlPmi6fVgdzlsV_pQ69",
       "mapId": "fa5b84f9-4443-4b77-8cd4-e93a1d113829",
